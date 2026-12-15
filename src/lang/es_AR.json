@@ -29,7 +29,7 @@
           "message": "Último y arranco."
         },
         {
-          "name": "Alguien",
+          "name": "Tu amigo",
           "time": "00:27",
           "initials": "A",
           "message": "Andá a tirar CV."
@@ -69,7 +69,7 @@
           "message": "Y este meme."
         },
         {
-          "name": "Alguien",
+          "name": "Dos Dager",
           "time": "15:03",
           "initials": "A",
           "message": "Andá a tirar CV."
@@ -103,10 +103,10 @@
           "message": "Hola, busco [puesto] en [lugar], presencial o remoto. Tengo [experiencia o formación]. Les dejo mi CV: [link]."
         },
         {
-          "name": "Alguien",
+          "name": "HHRR Milipili",
           "time": "09:11",
           "initials": "A",
-          "message": "¡Buenísimo! Lo reviso y te digo."
+          "message": "¡Malisimo! Ahi lo mando a chatpetes y te rechazo el cv."
         }
       ],
       "paragraphs": [
