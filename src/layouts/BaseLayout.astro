@@ -1,0 +1,90 @@
+---
+import '@fontsource/lato/latin-300.css';
+import '@fontsource/lato/latin-300-italic.css';
+import '@fontsource/lato/latin-400.css';
+import '@fontsource/lato/latin-400-italic.css';
+import '@fontsource/lato/latin-700.css';
+import '../styles/global.css';
+import type { Copy, Locale } from '../content';
+
+interface Props {
+  lang: Locale;
+  copy: Copy;
+}
+
+const { lang, copy } = Astro.props;
+
+const base = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/`;
+const paths: Record<Locale, string> = { es: base, en: `${base}en/` };
+const favicon = `${base}favicon.svg`;
+const ogLocale = lang === 'es' ? 'es_AR' : 'en_US';
+const languages: { code: Locale; label: string }[] = [
+  { code: 'es', label: 'Español' },
+  { code: 'en', label: 'English' },
+];
+
+const site = Astro.site;
+let canonical: string | undefined;
+let alternates: { hreflang: string; href: string }[] = [];
+if (site) {
+  canonical = new URL(paths[lang], site).href;
+  alternates = [
+    { hreflang: 'es', href: new URL(paths.es, site).href },
+    { hreflang: 'en', href: new URL(paths.en, site).href },
+    { hreflang: 'x-default', href: new URL(paths.es, site).href },
+  ];
+}
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{copy.title}</title>
+    <meta name="description" content={copy.description} />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#24123f" />
+    <link rel="icon" type="image/svg+xml" href={favicon} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    {alternates.map((alternate) => <link rel="alternate" hreflang={alternate.hreflang} href={alternate.href} />)}
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={copy.title} />
+    <meta property="og:description" content={copy.description} />
+    <meta property="og:locale" content={ogLocale} />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={copy.title} />
+    <meta name="twitter:description" content={copy.description} />
+  </head>
+  <body>
+    <main class="container">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>{copy.footer.disclaimer}</p>
+        <p>{copy.footer.statusLine}</p>
+        <p>
+          {copy.footer.creditBefore} <a href="https://nohello.net/">nohello.net</a>{copy.footer.creditAfter}
+        </p>
+        <div class="site-footer__languages">
+          <p>{copy.footer.languagesLead}</p>
+          <ul role="list">
+            {
+              languages.map((language) => (
+                <li><a
+                  href={paths[language.code]}
+                  hreflang={language.code}
+                  lang={language.code}
+                  aria-current={lang === language.code ? 'page' : undefined}
+                >{language.label}</a></li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

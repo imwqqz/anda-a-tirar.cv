@@ -1,0 +1,11 @@
+---
+import Home from '../../components/Home.astro';
+import { content } from '../../content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const copy = content.en;
+---
+
+<BaseLayout lang="en" copy={copy}>
+  <Home copy={copy} />
+</BaseLayout>

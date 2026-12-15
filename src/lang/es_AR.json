@@ -1,0 +1,134 @@
+{
+  "title": "No procrastines, andá a tirar CV",
+  "description": "Dejá de scrollear TikTok y mandar memes: abrí una búsqueda, tirá el CV y postulate, de una.",
+  "hero": {
+    "negation": "no",
+    "punch": "andá a tirar CV",
+    "typewriter": ["procrastines", "mires TikToks", "mandes memes", "esperes"],
+    "subtitle": "Che, dejá de scrollear y andá a tirar CV",
+    "leadBefore": "Imaginate que alguien te llena el chat de TikToks, memes y audios de tres minutos y te dice ",
+    "leadQuote": "«ya fue, mañana arranco»",
+    "leadAfter": "...",
+    "leadEmoji": "🤦"
+  },
+  "sections": {
+    "doomscroll": {
+      "title": "No hagas esto",
+      "tagline": "Scrollear TikTok en vez de tirar el CV.",
+      "chat": [
+        {
+          "name": "Vos",
+          "time": "23:41",
+          "initials": "V",
+          "message": "Un TikTok más y me pongo a buscar laburo."
+        },
+        {
+          "name": "Vos",
+          "time": "00:26",
+          "initials": "V",
+          "message": "Último y arranco."
+        },
+        {
+          "name": "Alguien",
+          "time": "00:27",
+          "initials": "A",
+          "message": "Andá a tirar CV."
+        }
+      ],
+      "lead": "Lo que en realidad estás haciendo es:",
+      "quote": "«Un TikTok más y arranco» tras «un TikTok más y arranco» tras «un TikTok más y arranco», mientras el CV junta polvo y la búsqueda sigue abierta en otra pestaña.",
+      "paragraphs": [
+        "Que no haya laburo no es tu culpa; que no haya plata, tampoco. Pero el algoritmo no te va a llamar para una entrevista: te va a tener ahí, pasando videos, hasta que se te vaya el día.",
+        "Tirar un CV no te garantiza el puesto, pero scrollear te garantiza cero entrevistas. Nadie te pide que agarres la pala hoy mismo: solo que dejes de darle de comer al algoritmo."
+      ],
+      "aside": "O, dicho de otro modo: «Quiero trabajar, pero primero me tengo que terminar este video». Boludo, el video dura quince segundos; el CV lo tenés pendiente desde marzo.",
+      "listLead": "Lo mismo vale para:",
+      "list": [
+        "Un TikTok más y arranco",
+        "Primero me hago un café",
+        "Ya fue, mañana arranco",
+        "Hoy no, ni ahí",
+        "Etc."
+      ],
+      "closing": "¡Cerrá TikTok y tirá el CV de una! 😫"
+    },
+    "memes": {
+      "title": "Tampoco hagas esto",
+      "tagline": "Mandar memes y TikToks en vez de tirar tu CV.",
+      "chat": [
+        {
+          "name": "Vos",
+          "time": "15:02",
+          "initials": "V",
+          "message": "Mirá este TikTok."
+        },
+        {
+          "name": "Vos",
+          "time": "15:02",
+          "initials": "V",
+          "message": "Y este meme."
+        },
+        {
+          "name": "Alguien",
+          "time": "15:03",
+          "initials": "A",
+          "message": "Andá a tirar CV."
+        }
+      ],
+      "lead": "Lo que en realidad estás esperando es:",
+      "quote": "Que alguien te responda «jajaja» y te firme el permiso para no tirar el CV hasta mañana.",
+      "paragraphs": [
+        "Por eso, si te contestan «andá a tirar CV», no te están ignorando: te están haciendo un favor. El meme no te va a conseguir una entrevista, pero el CV sí.",
+        "Mandar memes no es buscar laburo; es una manera de sentir que hacés algo mientras el CV sigue ahí, mirándote."
+      ],
+      "aside": "O, dicho de otro modo: «Todavía no mandé el CV, pero mirá qué gracioso este video».",
+      "listLead": "Lo mismo vale para:",
+      "list": [
+        "Mirá este TikTok",
+        "Te mando un meme",
+        "¿Ya viste este video?",
+        "Después del próximo arranco",
+        "Etc."
+      ],
+      "closing": "Guardate el meme, tirá el CV y después seguimos. 😫"
+    },
+    "apply": {
+      "title": "Mejor intenta esto",
+      "tagline": "Tirar el CV en vez de scrollear.",
+      "chat": [
+        {
+          "name": "Vos",
+          "time": "09:10",
+          "initials": "V",
+          "message": "Hola, busco [puesto] en [lugar], presencial o remoto. Tengo [experiencia o formación]. Les dejo mi CV: [link]."
+        },
+        {
+          "name": "Alguien",
+          "time": "09:11",
+          "initials": "A",
+          "message": "¡Buenísimo! Lo reviso y te digo."
+        }
+      ],
+      "paragraphs": [
+        "La solución no es esperar a que te den ganas: es abrir una búsqueda y tirar el CV. Un mensaje concreto con el puesto, la modalidad, tu experiencia y el link a tu CV se contesta; un TikTok no.",
+        "¿Que te paguen un palo y medio? Ojalá. Pero para que te lo lleguen a ofrecer primero hay que tirar el CV. Si te da cosa mandarlo así de directo, sumale todo el saludo que quieras: lo importante es que digas qué buscás y dónde pueden ver tu CV."
+      ],
+      "listLead": "Un mensaje que sí se contesta:",
+      "list": [
+        "Qué puesto buscás",
+        "Dónde y en qué modalidad",
+        "Qué experiencia o formación tenés",
+        "Un link o archivo a tu CV"
+      ],
+      "closing": "En resumen: cerrá TikTok, tirá el CV de una y dejá de esperar. 🎉"
+    }
+  },
+  "languageLabel": "Idioma",
+  "footer": {
+    "disclaimer": "Esto es en broma, pero no tanto (bueno, más o menos 👀), así que no te enojes con quien te pasó el link.",
+    "statusLine": "Dicho esto, si ves la URL de este sitio en la bio de alguien, prepárate para que te la mande cada vez que digas «ya fue, mañana arranco».",
+    "creditBefore": "Estética prestada de",
+    "creditAfter": ". Hecho con Astro, pnpm y TypeScript.",
+    "languagesLead": "Este sitio está disponible en:"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "title": "Stop procrastinating, just apply for a job",
+  "description": "Stop doomscrolling TikTok and sending memes: open a job listing, send your CV and apply already.",
+  "hero": {
+    "negation": "don't",
+    "punch": "just apply for a job",
+    "typewriter": ["procrastinate", "doomscroll", "send memes", "overthink"],
+    "subtitle": "Come on, stop scrolling and go send your CV",
+    "leadBefore": "Imagine someone floods your chat with TikToks, memes and three-minute voice notes and says ",
+    "leadQuote": "“nah, I'll start tomorrow”",
+    "leadAfter": "...",
+    "leadEmoji": "🤦"
+  },
+  "sections": {
+    "doomscroll": {
+      "title": "Don't do this",
+      "tagline": "Doomscrolling TikTok instead of applying for a job.",
+      "chat": [
+        {
+          "name": "You",
+          "time": "23:41",
+          "initials": "Y",
+          "message": "One more TikTok and I'll start job hunting."
+        },
+        {
+          "name": "You",
+          "time": "00:26",
+          "initials": "Y",
+          "message": "Last one, then I swear."
+        },
+        {
+          "name": "Someone",
+          "time": "00:27",
+          "initials": "S",
+          "message": "Just go apply for a job."
+        }
+      ],
+      "lead": "What you're actually doing is:",
+      "quote": "“One more TikTok and I'll start” after “one more TikTok and I'll start” after “one more TikTok and I'll start”, while your CV gathers dust and the job search stays open in another tab.",
+      "paragraphs": [
+        "If there are no jobs and no money, that's not your fault. But the algorithm won't call you for an interview: it'll keep you there, swiping video after video, until the day is gone.",
+        "Sending a CV doesn't guarantee you the job, but scrolling guarantees zero interviews. Nobody's asking you to land a job today: just stop feeding the algorithm."
+      ],
+      "aside": "Or, put another way: “I want a job, but first I have to finish this video.” Dude, the video is fifteen seconds long; your CV has been pending since March.",
+      "listLead": "The same goes for:",
+      "list": [
+        "One more TikTok and I'll start",
+        "Let me just make a coffee first",
+        "Nah, I'll start tomorrow",
+        "Not today, not a chance",
+        "Etc."
+      ],
+      "closing": "Close TikTok and send your CV already! 😫"
+    },
+    "memes": {
+      "title": "Also don't do this",
+      "tagline": "Sending memes and TikToks instead of sending your CV.",
+      "chat": [
+        {
+          "name": "You",
+          "time": "15:02",
+          "initials": "Y",
+          "message": "Hey, watch this TikTok."
+        },
+        {
+          "name": "You",
+          "time": "15:02",
+          "initials": "Y",
+          "message": "And this meme."
+        },
+        {
+          "name": "Someone",
+          "time": "15:03",
+          "initials": "S",
+          "message": "Just go apply for a job."
+        }
+      ],
+      "lead": "What you're actually waiting for is:",
+      "quote": "For someone to reply “lol” and sign you a permission slip to put off sending your CV until tomorrow.",
+      "paragraphs": [
+        "So if someone answers “just go apply for a job”, they're not ignoring you: they're doing you a solid. The meme won't get you an interview, but your CV will.",
+        "Sending memes isn't job hunting; it's a way to feel busy while your CV sits there, staring at you."
+      ],
+      "aside": "Or, put another way: “I haven't sent my CV yet, but look how funny this video is.”",
+      "listLead": "The same goes for:",
+      "list": [
+        "Watch this TikTok",
+        "Sending you a meme",
+        "Did you see this video?",
+        "I'll start after the next one",
+        "Etc."
+      ],
+      "closing": "Save the meme, send your CV, then we can keep going. 😫"
+    },
+    "apply": {
+      "title": "Better try this",
+      "tagline": "Sending your CV instead of scrolling.",
+      "chat": [
+        {
+          "name": "You",
+          "time": "09:10",
+          "initials": "Y",
+          "message": "Hi, I'm looking for [role] in [location], on-site or remote. I have [experience or training]. Here's my CV: [link]."
+        },
+        {
+          "name": "Someone",
+          "time": "09:11",
+          "initials": "S",
+          "message": "Nice! Let me take a look."
+        }
+      ],
+      "paragraphs": [
+        "The answer isn't to wait until you feel like it: it's to open a job listing and send your CV. A concrete message with the role, the setup, your experience and a link to your CV gets an answer; a TikTok doesn't.",
+        "A generous salary? Sure, fingers crossed. But for anyone to offer it, you first have to send your CV. If sending it cold feels rude, add as much greeting as you like: the point is to say what you want and where they can see your CV."
+      ],
+      "listLead": "A message that actually gets an answer:",
+      "list": [
+        "What role you want",
+        "Where, and on-site or remote",
+        "Your experience or training",
+        "A link or file with your CV"
+      ],
+      "closing": "So, to sum up: close TikTok, send your CV already and stop waiting around. 🎉"
+    }
+  },
+  "languageLabel": "Language",
+  "footer": {
+    "disclaimer": "This is a joke, but only kind of (okay, more or less 👀), so don't get mad at whoever sent you here.",
+    "statusLine": "That said, if you see this site's URL in someone's bio, expect them to send it every time you say “nah, I'll start tomorrow”.",
+    "creditBefore": "Styled after",
+    "creditAfter": ". Built with Astro, pnpm and TypeScript.",
+    "languagesLead": "This site is available in:"
+  }
+}

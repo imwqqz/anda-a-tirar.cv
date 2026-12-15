@@ -1,0 +1,60 @@
+---
+import type { ComparisonSection } from '../content';
+
+interface Props {
+  section: ComparisonSection;
+  kind: 'bad' | 'good';
+  id: string;
+}
+
+const { section, kind, id } = Astro.props;
+const titleId = `${id}-title`;
+const icon = kind === 'bad' ? '❌' : '✅';
+const checklistClass = kind === 'bad' ? 'checklist--dont' : 'checklist--do';
+const asker = section.chat[0]?.name;
+---
+
+<section class:list={['compare', `compare--${kind}`]} aria-labelledby={titleId}>
+  <div class="compare__side">
+    <h2 class="compare__title" id={titleId}>
+      <span class="compare__icon" aria-hidden="true">{icon}</span>
+      {section.title}
+    </h2>
+    <p class="compare__tagline">{section.tagline}</p>
+    <ol class="chat" role="list">
+      {
+        section.chat.map((message) => (
+          <li class="chat__message">
+            <span
+              class:list={['avatar', message.name === asker ? 'avatar--asker' : 'avatar--other']}
+              aria-hidden="true"
+            >
+              {message.initials}
+            </span>
+            <div class="chat__body">
+              <p class="chat__meta">
+                <span class="chat__name">{message.name}</span>
+                <span class="chat__time">{message.time}</span>
+              </p>
+              <p class="chat__text">{message.message}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+
+  <div class="compare__main">
+    <div class="panel">
+      {section.lead && <p>{section.lead}</p>}
+      {section.quote && <blockquote class="panel__quote">{section.quote}</blockquote>}
+      {section.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+      {section.aside && <p class="panel__aside">{section.aside}</p>}
+      <p class="panel__list-lead">{section.listLead}</p>
+      <ul class:list={['checklist', checklistClass]} role="list">
+        {section.list.map((item) => <li>{item}</li>)}
+      </ul>
+      <p class="panel__closing">{section.closing}</p>
+    </div>
+  </div>
+</section>

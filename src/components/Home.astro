@@ -1,0 +1,98 @@
+---
+import type { Copy } from '../content';
+import Comparison from './Comparison.astro';
+
+interface Props {
+  copy: Copy;
+}
+
+const { copy } = Astro.props;
+---
+
+<section class="hero">
+  <h1 class="hero__title">
+    <span class="hero__line">
+      {copy.hero.negation}
+      <span class="typewriter" data-typewriter data-words={copy.hero.typewriter.join('|')}>
+        <s class="strike">{copy.hero.typewriter[0]}</s><span class="type-cursor" aria-hidden="true"></span>
+      </span>
+    </span>
+    <span class="hero__line">{copy.hero.punch}</span>
+  </h1>
+  <p class="hero__subtitle">{copy.hero.subtitle}</p>
+  <p class="hero__lead">
+    {copy.hero.leadBefore}<em>{copy.hero.leadQuote}</em>{copy.hero.leadAfter}&nbsp;<span
+      class="hero__emoji"
+      aria-hidden="true">{copy.hero.leadEmoji}</span>
+  </p>
+</section>
+
+<Comparison section={copy.sections.doomscroll} kind="bad" id="doomscroll" />
+<Comparison section={copy.sections.memes} kind="bad" id="memes" />
+<Comparison section={copy.sections.apply} kind="good" id="apply" />
+
+<script>
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const typewriters = document.querySelectorAll<HTMLElement>('[data-typewriter]');
+
+  typewriters.forEach((el) => {
+    const output = el.querySelector<HTMLElement>('.strike');
+    const words = (el.dataset.words ?? '').split('|').filter(Boolean);
+    if (!output || words.length < 2 || reduceMotion.matches) return;
+
+    const TYPE_MS = 80;
+    const DELETE_MS = 45;
+    const HOLD_MS = 2000;
+
+    let wordIndex = 0;
+    let charIndex = words[0].length;
+    let deleting = true;
+    let timer = 0;
+
+    const stop = () => {
+      window.clearTimeout(timer);
+      output.textContent = words[0];
+      el.classList.remove('is-active', 'is-typing');
+    };
+
+    const tick = () => {
+      if (reduceMotion.matches) {
+        stop();
+        return;
+      }
+
+      const word = words[wordIndex];
+
+      if (deleting) {
+        el.classList.add('is-typing');
+        charIndex -= 1;
+        output.textContent = word.slice(0, charIndex);
+        if (charIndex === 0) {
+          deleting = false;
+          wordIndex = (wordIndex + 1) % words.length;
+          timer = window.setTimeout(tick, TYPE_MS);
+        } else {
+          timer = window.setTimeout(tick, DELETE_MS);
+        }
+        return;
+      }
+
+      charIndex += 1;
+      el.classList.add('is-typing');
+      output.textContent = word.slice(0, charIndex);
+      if (charIndex === word.length) {
+        deleting = true;
+        el.classList.remove('is-typing');
+        timer = window.setTimeout(tick, HOLD_MS);
+      } else {
+        timer = window.setTimeout(tick, TYPE_MS);
+      }
+    };
+
+    el.classList.add('is-active');
+    timer = window.setTimeout(tick, HOLD_MS);
+    reduceMotion.addEventListener('change', () => {
+      if (reduceMotion.matches) stop();
+    });
+  });
+</script>
